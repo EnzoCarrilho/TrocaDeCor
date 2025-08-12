@@ -30,3 +30,7 @@ body{
 .cor {
     background-color: var(--bg-color);
 }
+
+.vermelho{
+    background-color: red;
+}
